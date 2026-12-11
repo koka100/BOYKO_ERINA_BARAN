@@ -64,4 +64,4 @@
 - Данные доступны участникам группы в соответствии с их правами
 
 ## Схема (ссылка)
-[Ссылка на диаграмму]([https://drive.google.com/file/d/1X4UcL-wFsX8_r3Zx4FaaPdBkIN1uM5Js/view?usp=sharing](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=user_flow_scheme.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1X4UcL-wFsX8_r3Zx4FaaPdBkIN1uM5Js%26export%3Ddownload))
+[Ссылка на диаграмму](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=user_flow_scheme.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1X4UcL-wFsX8_r3Zx4FaaPdBkIN1uM5Js%26export%3Ddownload)
